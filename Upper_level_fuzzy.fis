@@ -1,0 +1,99 @@
+[System]
+Name='Upper_level_fuzzy'
+Type='mamdani'
+Version=2.0
+NumInputs=2
+NumOutputs=1
+NumRules=49
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='yaw_rate_error'
+Range=[-1 1]
+NumMFs=7
+MF1='negative_extreme':'trapmf',[-1 -1 -0.75 -0.5]
+MF2='negative_middle':'trimf',[-0.75 -0.5 -0.25]
+MF3='negative_low':'trimf',[-0.5 -0.25 0]
+MF4='neutral':'trimf',[-0.25 0 0.25]
+MF5='positive_low':'trimf',[0 0.25 0.5]
+MF6='positive_middle':'trimf',[0.25 0.5 0.75]
+MF7='positive_extream':'trapmf',[0.5 0.75 1 1]
+
+[Input2]
+Name='side_slip_error'
+Range=[-1 1]
+NumMFs=7
+MF1='negative_extreme':'trapmf',[-1 -1 -0.75 -0.5]
+MF2='negative_middle':'trimf',[-0.75 -0.5 -0.25]
+MF3='negative_low':'trimf',[-0.5 -0.25 0]
+MF4='neutral':'trimf',[-0.25 0 0.25]
+MF5='positive_low':'trimf',[0 0.25 0.5]
+MF6='positive_middle':'trimf',[0.25 0.5 0.75]
+MF7='positive_extream':'trapmf',[0.5 0.75 1 1]
+
+[Output1]
+Name='yaw_moment'
+Range=[-40 40]
+NumMFs=7
+MF1='level_1':'trapmf',[-40 -40 -31.11 -24]
+MF2='lever_2':'trimf',[-30.2222222222222 -21.3333333333333 -12.4444444444444]
+MF3='level_3':'trimf',[-19.5555555555556 -10.6666666666667 -1.77777777777778]
+MF4='level_4':'trimf',[-8.88888888888889 -3.5527136788005e-15 8.88888888888888]
+MF5='level_5':'trimf',[1.77777777777778 10.6666666666667 19.5555555555556]
+MF6='level_6':'trimf',[12.4444444444444 21.3333333333333 30.2222222222222]
+MF7='level_7':'trapmf',[24 31.11 40 40]
+
+[Rules]
+1 1, 1 (1) : 2
+2 1, 1 (1) : 2
+3 1, 1 (1) : 2
+4 1, 1 (1) : 2
+5 1, 1 (1) : 2
+6 1, 1 (1) : 2
+7 1, 1 (1) : 2
+1 2, 1 (1) : 2
+2 2, 1 (1) : 2
+3 2, 1 (1) : 2
+4 2, 1 (1) : 2
+5 2, 1 (1) : 2
+6 2, 1 (1) : 2
+7 2, 1 (1) : 2
+1 3, 1 (1) : 2
+2 3, 1 (1) : 2
+3 3, 1 (1) : 2
+4 3, 1 (1) : 2
+5 3, 1 (1) : 2
+6 3, 1 (1) : 2
+7 3, 1 (1) : 2
+1 4, 1 (1) : 2
+2 4, 1 (1) : 2
+3 4, 1 (1) : 2
+4 4, 1 (1) : 2
+5 4, 1 (1) : 2
+6 4, 1 (1) : 2
+7 4, 1 (1) : 2
+1 5, 1 (1) : 2
+2 5, 1 (1) : 2
+3 5, 1 (1) : 2
+4 5, 1 (1) : 2
+5 5, 1 (1) : 2
+6 5, 1 (1) : 2
+7 5, 1 (1) : 2
+1 6, 1 (1) : 2
+2 6, 1 (1) : 2
+3 6, 1 (1) : 2
+4 6, 1 (1) : 2
+5 6, 1 (1) : 2
+6 6, 1 (1) : 2
+7 6, 1 (1) : 2
+1 7, 1 (1) : 2
+2 7, 1 (1) : 2
+3 7, 1 (1) : 2
+4 7, 1 (1) : 2
+5 7, 1 (1) : 2
+6 7, 1 (1) : 2
+7 7, 1 (1) : 2
